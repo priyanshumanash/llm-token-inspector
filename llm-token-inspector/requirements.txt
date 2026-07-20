@@ -1,0 +1,3 @@
+# Optional but recommended: exact BPE token counts.
+# Without it, scripts fall back to an approximate tokenizer and say so.
+tiktoken>=0.7.0
